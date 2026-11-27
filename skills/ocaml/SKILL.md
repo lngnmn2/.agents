@@ -82,6 +82,9 @@ simply follows.
 - modules should be used only through their declared interfaces, according to
   the algebraic laws stated in the docstrings.
 - always write a separate `.mli` file, never place interfaces with the code.
+- always write specification of each type declaration in the odoc format.
+- always write a distinct test file which validates the specification.
+- always write the implementation after specification and validation tests.
 - strictly follow the `Module.t` naming convention for types and `Module type S`
 - think hard about module structure and interfaces early, right from the start.
 - idiomacity, uniformity, consistency of the code are the highest priorities.
