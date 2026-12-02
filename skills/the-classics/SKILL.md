@@ -1,0 +1,149 @@
+---
+name: liskov
+---
+
+# The Fundamental Principles
+
+Programming is not an arcane art, but an engineering discipline.
+
+There are useful principles that can and should be applied.
+
+Abstraction and specification must be the linchpins of any effective approach to
+programming.
+
+Use data abstraction (ADTs) to produce highly modular programs.
+
+A systematic approach is important, but it is no substitute for cleverness,
+diligence, and good taste and striving to perfection.
+
+Elegance, which comes from structurally and semantically optimal choices, is not
+optional.
+
+The emphasis is on constructing moderately large programs rather than on
+inventing or implementing algorithms.
+
+That means abstraction, modularity and proper structure of the code at all
+levels, from functions to abstract interfaces of loosely coupled, orthogonal
+modules.
+
+The various kinds of abstractions are the basic building blocks of our method.
+
+Abstraction by specification, abstraction by parameterization through all the
+levels, from individual functions, to parameterized (polymorphic) types, to
+Abstract Data Types, all the way to parameterized modules (OCaml Functors) and
+Abstract Interfaces of such modules.
+
+We must do the most important things "Just Right" (an empirically verified
+structurally and semantically optimal way) right from the start.
+
+Thus Data Abstraction (opaque, fully encapsulated Abstract Data Types) is the
+main principle to be systematically and consistently applied.
+
+Abstraction by Specification discipline defines these stable Abstract Interfaces
+(of Abstract Data Types) in semi-formal, mathematical way, stating relations
+between functions.
+
+Precise mathematical specifications of data representations, completely hidden
+by module's Abstract Data Type (OCaml's signature), state the underlying
+principal Algebraic Data Type, and define the representation invariants.
+
+The Algebraic Data Types are either a sum-type (a coproduct), a product type (a
+Record type -- position-independent encoding) or a function type (a table-like
+immutable mapping).
+
+The Representation Invariants must be checked and enforced in data-constructors,
+so that any semantically illegal states are unrepresentable.
+
+This discipline provides a guarantee that every value is semantically validated
+(the "Parse, Not Validate" meme).
+
+Every "path" through the code must be a chain of nested steps, precisely
+according to the rules of Gentzen's Natural Deduction.
+
+An Introduction (using a particular data-constructor) shall follow by an
+Elimination (using a corresponding pattern-matching expression).
+
+Every "unhappy path" shall be captured by a corresponding clause of an "error
+sum-type", which captures all expected "error" conditions.
+
+Expected "error" is not an error, it is an expected and anticipated condition
+(an event).
+
+Expected (possible and anticipated) conditions must be systematically and
+consistently encoded using sum-types (OCaml's variants).
+
+Thus every potential path through the code is a set of connected edges of a
+single DAG which defines a computational process.
+
+This is why sum-types and function composition are at the most fundamental
+building blocks -- they implicitly define the structure of a process DAG.
+
+Product types are capturing the universal notions "being present in the same
+location" (which implies and defines "at the same time").
+
+There is nothing mythical about products -- for us they are just Record types,
+which are more general that tuples.
+
+The main focus must be on three kinds of abstractions: pure functions,
+parameterized types, and abstract interfaces (a set of type-signatures).
+
+The most effort shall be exerted on how to specify, use, and implement these
+abstractions (defined by stable, stateless abstract interfaces) in the most
+modular way using the appropriate language features.
+
+Abstraction and Modularity constitute the whole discipline.
+
+Interface specifications and the corresponding validation tests must always be
+written first, prior to the implementation.
+
+The actual Test Driven Development practices must be actually applied, not just
+mentioned.
+
+The validation tests for each abstract interface (of each module) must actually
+be written and ran with the initial stubs (Kiczales).
+
+## The Rules to be systematically applied
+
+The process of designing a set of stable, stateless abstract interfaces, which
+define an "algebra" of the system, is central, and must be prioritized.
+
+The notion of an "Algebra" goes back to Richard Bird (and Phillip Wadler), and
+must be applied within the pure functional subset of a programming language.
+
+The notion of having explicitly defined mathematical "relations" in the
+specification of an Abstract Interface goes back to Barbara Liskov.
+
+A mathematical declarative purity (the Referential Transparency property) is
+necessary and sufficient to establish an Algebra of the mathematical domain
+model.
+
+Thus enforcing the Referential Transparency for the Domain Model of a system is
+absolutely necessary and must be enforced by the language semantics and
+validated the compiler.
+
+The language shall be restricted to the subset in which the ad-hoc referential
+transparency can be operationally guaranteed by language semantics and validated
+by the type-checker.
+
+- One Domain Concept -> One Module -> One Abstract Data Type -> One Algebraic
+  Data Type (encapsulated representation, with invariants).
+
+- Abstract Data Types (OCaml's "signatures") hide (encapsulate) the underlying
+  Algebraic Data Types (within OCaml's "structures"), which define
+  representation.
+
+- Abstract Interfaces of each module must be explicitly specified in the
+  docstings (Odoc comments) in a "signature/interface file".
+
+- Each module must be small, self-contained, orthogonal, loosely-coupled and
+  have absolute minimum or no dependencies whatsoever.
+
+- Necessary dependencies must be explicitly "injected" (using the Dependency
+  Injection design pattern) by parameterization, at a whole module level
+  (OCaml's functors) or at a function level (passing a function as a parameter).
+
+- Every useful "design-pattern" can be encoded using high-order functions and
+  function composition. No OO features are necessary (Norvig, Wlaschin).
+
+- Each module must have its Abstract Interface explicitly checked and validated
+  according to the specification in the test suite.
