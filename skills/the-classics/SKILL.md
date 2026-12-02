@@ -1,5 +1,8 @@
 ---
-name: liskov
+name: the-classics
+description:
+  The set of principles and rules from the classic CS literature to be
+  systematically applied.
 ---
 
 # The Fundamental Principles
