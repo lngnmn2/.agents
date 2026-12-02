@@ -183,10 +183,27 @@ The main concern is to stay at the same level of abstraction, without reaching
 to the lower, and especially the upper, levels of abstraction.
 
 This is where the proper, impenetrable Abstraction Barriers come into play as
-actual physical boundaries (biological membranes).
+actual physical boundaries (or biological membranes). We must explicitly
+introduce them.
+
+Stateless Abstract Interfaces (a set of type signatures together with a
+specification and "laws", not the representation invariants, which must be
+hidden) is what define Abstraction Boundaries and establish impenetrable
+Abstraction Barriers.
 
 The process of designing a set of stable, stateless abstract interfaces, which
 define an "algebra" of the system, is central, and must be prioritized.
+
+As the next step we develop "high-level domain-specific languages," built around
+some fixed set of relatively general data structures (trees, queues, tables) and
+a powerful set of domain-specific primitives that can be used to manipulate
+them.
+
+A clear hierarchy of layers of pure-functional embedded DSLs, which have an
+one-to-one correspondence with (is isomorphic to) the layered structure of the
+Problem Domain is the ultimate design goal.
+
+This is how we must design our code.
 
 The notion of an "Algebra" goes back to Richard Bird (and Phillip Wadler), and
 must be applied within the pure functional subset of a programming language.
