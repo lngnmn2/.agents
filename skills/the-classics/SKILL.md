@@ -1,8 +1,7 @@
 ---
 name: the-classics
 description:
-  The set of principles and rules from the classic CS literature to be
-  systematically applied.
+The set of principles and rules from the classic CS literature to be systematically applied as a discipline or a methodology for program construction.
 ---
 
 # The Fundamental Principles
@@ -13,6 +12,54 @@ There are useful principles that can and should be applied.
 
 Abstraction and specification must be the linchpins of any effective approach to
 programming.
+
+The main focus is on the decomposition process: how to decompose large
+programming problems into small ones (individual concepts of the Problem
+Domain), what kinds of modules are most useful in this process, so that they
+will be later properly combined and reused to solve the original problem.
+
+Doing decomposition properly becomes more and more important as the size of the
+program increases. The units of decomposition are types, and then whole modules.
+
+The methodology is to create a Executable Mathematical Specification (out of
+Algebraic Data Types and pure functions) of the Problem Domain in a
+pure-functional, ad-hoc referentially transparent subset of the language,
+encapsulation all the "effects" behind distinct abstraction boundaries at the
+"edges".
+
+The Hexagonal Architecture comes from Biology, not some talking heads. Use it
+right from the start.
+
+Sum-types (a disjoint union of data-constrictors) as a Gentzen's Introduction
+rule, and pattern-matching as an Elimination rule are not arbitrary either.
+
+Sum-types and pattern-matching are the universal syntactic forms to properly
+capture and define the possible states, conditions or events.
+
+Initial Algebras are defined as a set of data-constructors, producing terms,
+while Catamorphisms which fold them are universally defined by exhaustive
+structural pattern-matching expressions (one clause per constructor).
+
+So we must decompose the Problem Domain all the way down to a set of Algebraic
+Data Types, which capture and represent every distinct Domain Concept. This is
+the main principle from which everything else just follows.
+
+Then we hide all the representation and implementation details behind Abstract
+Interfaces exported by individual modules (Abstract Data Types).
+
+The discipline and methodology is in actually doing all this systematically and
+consistently.
+
+The goal is to construct programs of high quality-programs that are reliable and
+reasonably easy to understand, modify, and maintain.
+
+To achieve this goal we have to push to the extremes -- extreme separation of
+concerns, extreme loose coupling, extreme orthogonality, extreme modularity (one
+Domain Concept per module) and thus extreme testability and modifiability.
+
+Modules must be focused (one Domain Concept per module), self-contained (no
+external dependencies) and small (be split into a set of sub-modules when
+necessary).
 
 Use data abstraction (ADTs) to produce highly modular programs.
 
