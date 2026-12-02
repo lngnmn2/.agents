@@ -154,6 +154,37 @@ be written and ran with the initial stubs (Kiczales).
 
 ## The Rules to be systematically applied
 
+The methodology is to develop programs by means of problem decomposition based
+on a recognition of proper abstractions. Decomposition and abstraction, the two
+key concepts.
+
+When we decompose a problem, we factor it into separable subproblems in such a
+way that:
+
+1. each subproblem is at the same level of detail;
+2. each subproblem can be solved independently; and
+3. the solutions to the subproblems can be combined to solve the original
+   problem.
+
+Staying at the same high-level of details is the most important principle.
+Orthogonality and decoupling is the second.
+
+Large or poorly understood problems are difficult to decompose properly.
+Abstraction is a way to do decomposition productively by changing the level of
+detail to be considered.
+
+To Decompose the Problem Domain in the most meaningful way, the Domain Driven
+Development practices and techniques must be systematically applied.
+
+We use the language of the Domain Experts to extract and capture the individual
+Concepts (nouns) and Processes (verbs) they use to communicate their knowledge.
+
+The main concern is to stay at the same level of abstraction, without reaching
+to the lower, and especially the upper, levels of abstraction.
+
+This is where the proper, impenetrable Abstraction Barriers come into play as
+actual physical boundaries (biological membranes).
+
 The process of designing a set of stable, stateless abstract interfaces, which
 define an "algebra" of the system, is central, and must be prioritized.
 
