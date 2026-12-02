@@ -203,7 +203,11 @@ A clear hierarchy of layers of pure-functional embedded DSLs, which have an
 one-to-one correspondence with (is isomorphic to) the layered structure of the
 Problem Domain is the ultimate design goal.
 
-This is how we must design our code.
+To actually achieve such structural isomorphism is what Domain Driven Design
+practices are for. Use Domain Driven Design techniques to capture and extract a
+clear conceptual hierarchy of the Problem Domain.
+
+This is how we must design and write down our code.
 
 The notion of an "Algebra" goes back to Richard Bird (and Phillip Wadler), and
 must be applied within the pure functional subset of a programming language.
