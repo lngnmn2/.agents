@@ -249,3 +249,45 @@ by the type-checker.
 
 - Each module must have its Abstract Interface explicitly checked and validated
   according to the specification in the test suite.
+
+## The Coding guidelines to follow
+
+The most powerful kind of code constructs other code that has been bundled with
+just the right amount of curated data; such a bundle is not just a “function
+pointer” but a closure (in a functional language).
+
+Use lexical Closures.
+
+Don't just use functions; use generic functions, which are open-ended in a way
+that plain functions are not.
+
+Keep functions small.
+
+Often the best thing for a function to return is another function (that has been
+customized with curated data) -- a closure that captured some of its arguments.
+
+Use currying and partial application systematically and consistently.
+
+Explicitly design for the first argument of a function to be curried on (and
+partially applied), and the last argument to be pattern-matched on (using the
+`= function` syntactic form in OCaml).
+
+Use partial application for implementing the dependency injection pattern.
+
+From these building blocks construct a domain-specific language (an embedded
+DSL) for each sub-problem.
+
+The best way to attack a family of hard problems is to make a language—a set of
+primitives, means of combination, and means of abstraction—that makes the
+solutions for those problems easy to express in it.
+
+## The summary
+
+Systematically and consistently applying the techniques from the Domain Driven
+Design discipline to capture the conceptual hierarchical structure of the
+Problem Domain and to build the corresponding layers of embedded functional DSLs
+is the main methodology.
+
+The goal is to establish a structural isomorphism between an inherent structure
+of the problem and the layers of DSLs used to "talk"" about it, the way domain
+experts do.
