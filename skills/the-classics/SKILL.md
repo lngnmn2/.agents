@@ -287,6 +287,36 @@ A central problem in system engineering is the establishment of interfaces that
 allow the interconnection of components so that the functions of those
 components can be combined to build compound functions.
 
+The behavior of the "data objects" is expressed most naturally in terms of a set
+of operations that are meaningful for those "objects", just like mathematical
+abstractions, such as Sets.
+
+Thus a data abstraction (or an Abstract Data Type) consists of a set of
+"objects" and a set of operations characterizing the behavior of the "objects",
+exactly like a Group or a Ring in mathematics.
+
+The "laws" are statements which define relations of more that one operation
+which must always hold. Such relations among operations is what makes a data
+abstraction something more than just a set of procedures.
+
+Do not just present independent definitions of each operation (function), but
+rather define them by showing how they relate to one another and explicitly
+validate them in the tests. This is how actual Algebras are constructed.
+
+The data abstractions must form its own layered hierarchical structure,
+separated by clean abstraction barriers -- Abstract Interfaces, just like the
+classic Iterator.
+
+The key insight is to use a set of combinators as the basis of a DSL, such that
+the common Abstract Interface is the same for both primitive and compound
+"objects".
+
+We use lexical Closures to abstract over simple behaviors -- to actually
+implement "Dependency Injection" and other classic "design patterns".
+
+With Modules we abstract over whole Interfaces (by specifications), which state
+the required capabilities or behaviors.
+
 Systematically and consistently applying the techniques from the Domain Driven
 Design discipline to capture the conceptual hierarchical structure of the
 Problem Domain and to build the corresponding layers of embedded functional DSLs
