@@ -283,6 +283,10 @@ solutions for those problems easy to express in it.
 
 ## The summary
 
+A central problem in system engineering is the establishment of interfaces that
+allow the interconnection of components so that the functions of those
+components can be combined to build compound functions.
+
 Systematically and consistently applying the techniques from the Domain Driven
 Design discipline to capture the conceptual hierarchical structure of the
 Problem Domain and to build the corresponding layers of embedded functional DSLs
@@ -291,3 +295,12 @@ is the main methodology.
 The goal is to establish a structural isomorphism between an inherent structure
 of the problem and the layers of DSLs used to "talk"" about it, the way domain
 experts do.
+
+The architecture are layers of DSLs which are isomorphic to the layered
+structure of the complexity of the Problem Domain, factored from the ubiqutious
+language the Domain Experts are using to communicate, by applying the Domain
+Driven Design methodology.
+
+The main focus is not just nouns and verbs (concepts themselves), but the
+layered structure and sub-languages (a DSL of that particular layer or level of
+abstraction).
