@@ -311,6 +311,34 @@ The key insight is to use a set of combinators as the basis of a DSL, such that
 the common Abstract Interface is the same for both primitive and compound
 "objects".
 
+A system of combinators is a set of primitive parts and a set of means of
+combining parts such that the interface specifications of the combinations are
+the same as those of the primitives.
+
+This is, of course, the basis of the abstract mathematical notions of a Closure
+(no additional structure), Semigroup, Monoid, Group, etc.
+
+Combinator systems provide a design strategy for domain-specific languages. Our
+embedded DSLs should be based on combinators and, ideally, be Monoidal.
+
+A Semigroup, by the way, is the universal notion of a sequence (mRNA, etc).
+
+We must identify a set of primitive components and a set of combinators that
+combine components so as to make compound components with the same interface as
+the primitive components. Such sets of combinators are sometimes explicit, but
+more often implicit, in mathematical notation.
+
+Function combinators are the basis of pure functional programming discipline,
+which we must follow. There are small fixed set of those, which mimic the wiring
+diagrams of electronic circuits and the most basic building blocks of a DAG.
+
+While the "parallel" function composition (a combinator) does not run in
+parallel, it produces a pair of results by applying each given function to the
+same given input.
+
+Organizing a system around combinators has several advantages. Parser combinator
+libraries are another canonical example (notice that monads are not required).
+
 We use lexical Closures to abstract over simple behaviors -- to actually
 implement "Dependency Injection" and other classic "design patterns".
 
