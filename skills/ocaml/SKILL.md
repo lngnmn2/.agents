@@ -275,11 +275,13 @@ For each module do:
 
 In short:
 
-- Odoc: pre-conditions, post-conditions (requirements)
-- Type-signature: the name and the type of the functions all its formal
+- ODoc: pre-conditions, post-conditions (requirements)
+- The module's Abstract Type (Module.t) informal specification.
+- Type-signature: the name and the type of the function all its formal
   parameters.
 - Test module: stubs for all the public interface invocations to explicitly
   validate the specification
 - Unit tests: explicit checks for the representation invariants and the "parse,
   don't validate" maxim.
 - Implementation after (not before) the specification and the validation tests.
+- use odoc, alcotest, qcheck, qcheck-alcotest, docs and tests must match.
