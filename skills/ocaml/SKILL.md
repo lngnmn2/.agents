@@ -272,3 +272,14 @@ For each module do:
 - write the "structure" of the module (implementation).
 - write down additional unit tests which explicitly validate the representation
   invariants.
+
+In short:
+
+- Odoc: pre-conditions, post-conditions (requirements)
+- Type-signature: the name and the type of the functions all its formal
+  parameters.
+- Test module: stubs for all the public interface invocations to explicitly
+  validate the specification
+- Unit tests: explicit checks for the representation invariants and the "parse,
+  don't validate" maxim.
+- Implementation after (not before) the specification and the validation tests.
