@@ -1,7 +1,7 @@
 ---
 name: ocaml
 description:
-  The rules to apply and the principles to follow to write idiomatic Ocaml code
+  The rules to apply and the principles to follow to write idiomatic OCaml code
 ---
 
 # Explicit Functional OCaml
@@ -203,10 +203,10 @@ simply follows.
 ## The Tagless Final pattern
 
 - implement the pure Domain Model using the Tagless Final pattern.
-- do not re-implement a VM within the Ocaml language VM and runtime. Reuse it.
-- Ocaml syntactic forms are an implicit AST. Ocaml's functions are transitions.
+- do not re-implement a VM within the OCaml language VM and runtime. Reuse it.
+- OCaml syntactic forms are an implicit AST. OCaml's functions are transitions.
 - use the modules to define abstract interfaces (ADTs) of the Interpreters.
-- parameterize these modules (we do not have type-classes or traits in Ocaml).
+- parameterize these modules (we do not have type-classes or traits in OCaml).
 - implementation of such abstract interface produce an Interpreter of Effects.
 - intended pure Algebraic Effects are just variant types (Initial Algebras).
 
@@ -252,7 +252,7 @@ Use the rules and principles from the CS 3110 by Michael Clarkson at Cornell
 University.
 
 Strictly follow the naming conventions, standard idioms and common techniques
-used in the interface specifications and module implementations of the Ocaml
+used in the interface specifications and module implementations of the OCaml
 Standard Library.
 
 Follow the Jane Street's guidelines and OCaml style guide, for their Base and
