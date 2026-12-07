@@ -240,3 +240,35 @@ not silently become the public model of the domain.
    use `('a, error) result` when the caller must distinguish a normal rejection
    or failure. A Boolean, a sentinel, or a free-form error string is not an
    adequate replacement for a domain outcome.
+
+## The process to follow step by step when writing down the source code
+
+The quality of the design of the public stateless Abstract Interfaces is the
+most important consideration, everything follows from the interfaces.
+
+Strictly follow the Systematic Program Design methodology by Gregor Kiczales.
+
+Use the rules and principles from the CS 3110 by Michael Clarkson at Cornell
+University.
+
+Strictly follow the naming conventions, standard idioms and common techniques
+used in the interface specifications and module implementations of the Ocaml
+Standard Library.
+
+Follow the Jane Street's guidelines and OCaml style guide, for their Base and
+Core libraries.
+
+For each module do:
+
+- identify its proper name using Domain Driven Design techniques (the name the
+  domain experts use for this particular concept or aspect of the Domain)
+- formally specify the public interface of the module -- all the
+  type-signatures.
+- write the Odoc comments for each type-signature (name, type, parameters)
+  first.
+- write down the module's full signature in a distinct .mli file.
+- write the tests with stubs that check the constraints and invariants.
+- run the tests with stubs, to make sure every function is tested.
+- write the "structure" of the module (implementation).
+- write down additional unit tests which explicitly validate the representation
+  invariants.
