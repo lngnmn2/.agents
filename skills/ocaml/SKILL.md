@@ -260,6 +260,7 @@ Core libraries.
 
 For each module do:
 
+- a module provides an abstraction, specified by its public interface.
 - identify its proper name using Domain Driven Design techniques (the name the
   domain experts use for this particular concept or aspect of the Domain)
 - formally specify the public interface of the module -- all the
